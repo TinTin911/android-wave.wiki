@@ -1,3 +1,3 @@
-Welcome to the android-wave wiki!
+# Welcome to the android-wave wiki!
 
-Android wave is the mobile app for Apache wave. 
+### Android wave is the mobile app for Apache wave. 
